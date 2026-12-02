@@ -76,10 +76,4 @@ My goal is to strengthen my technical foundation, gain hands-on industry experie
 
 ---
 
-### Let's Connect
-
-- GitHub: [@asfamn](https://github.com/asfamn)
-
----
-
 *Learning continuously. Building practical skills. Improving one step at a time.*
